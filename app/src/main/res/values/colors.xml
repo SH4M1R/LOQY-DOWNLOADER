@@ -1,0 +1,7 @@
+<resources>
+    <color name="loqy_background">#000000</color>
+    <color name="loqy_panel">#0B1619</color>
+    <color name="loqy_accent">#019CAF</color>
+    <color name="loqy_teal_mid">#016471</color>
+    <color name="loqy_teal_dark">#013037</color>
+</resources>

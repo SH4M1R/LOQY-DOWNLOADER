@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.LOQY" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/loqy_background</item>
+        <item name="android:colorBackground">@color/loqy_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Actividad invisible para "Compartir → LOQY" y el widget -->
+    <style name="Theme.LOQY.Transparent" parent="Theme.LOQY">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

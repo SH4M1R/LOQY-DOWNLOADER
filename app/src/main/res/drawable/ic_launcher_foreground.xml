@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Flecha de descarga con degradado cian → violeta (dentro de la zona segura 66dp) -->
+    <path android:pathData="M48,28 L60,28 L60,52 L70,52 L54,70 L38,52 L48,52 Z M36,76 L72,76 Q75,76 75,79 L75,81 Q75,84 72,84 L36,84 Q33,84 33,81 L33,79 Q33,76 36,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="33"
+                android:startY="28"
+                android:endX="75"
+                android:endY="84">
+                <item android:offset="0" android:color="#36DBF0" />
+                <item android:offset="1" android:color="#8F7DFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,10 @@
+LOQY Downloader v1.3 — Código fuente Android
+
+1) Abrir esta carpeta en Android Studio (JDK 17).
+2) Sincronizar Gradle (si pide el wrapper: gradlew.bat --version).
+3) Build > Build APK(s)  ->  app/build/outputs/apk/debug/app-debug.apk
+4) Instalar en el teléfono (Android 10+, arm64).
+
+Este ZIP NO contiene un APK precompilado y el código no se pudo compilar en el entorno de generación.
+Si un sitio deja de funcionar: Ajustes > Actualizar yt-dlp.
+Más detalles: README.md
